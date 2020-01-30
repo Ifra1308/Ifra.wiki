@@ -22,9 +22,12 @@ There are many solutions with respect to the given need statement. There are pro
 Snaily Bot infinite surface drawing bot.
 
 ![](https://github.com/Ifra1308/Ifra/blob/master/1.jpg)
+
 •	Sphere-O-Bot.
 
+![](https://github.com/Ifra1308/Ifra/blob/master/DSC_1011-1.jpg)
 
+•	Trash built BT line drawing bot.
 
 
 
