@@ -35,7 +35,57 @@ There are many solutions with respect to the given need statement. There are pro
 
 	Arduino XY plotter drawing machine.
 
+![](https://github.com/Ifra1308/Ifra/blob/master/download.jpg)
 
+## 4.	Inventory and resource:
+
+## 5.	Solutions:
+The need statement has a few solutions that are already available in the market. Those solutions that directly link with the need statements are:
+### •	Snaily Bot infinite surface drawing bot.
+This Bot is designed to draw an image on the smooth and horizontal surface. The image data can be feed from the serial terminal in form of gcode. To send gcode data we write python script, which read gcode file and sent it to Arduino and waits for ACK from Arduino to send next line.
+
+[video](https://www.instructables.com/id/Snaily-Bot-Infinite-Surface-Drawing-Bot/)
+
+### •	Sphere-O-Bot.
+The Sphere-O-Bot is a simple 2 axis drawing machine that can draw on most spherical surfaces. You can use it to decorate balls or eggs. The robot is based on the cool original design of Evil Mad Scientist
+If you have a 3D Printer and get the ancillary elements (basic hardware + Arduino), you can create this ART robot
+
+[video](https://www.instructables.com/id/Sphere-o-bot-a-Friendly-Art-Robot/)
+
+•	Trash built BT line drawing bot.
+ The main aim of this bot is to cover a large space for drawing. So fixed robotic arms can't do it, So we can plan for a bot which is able to draw in flat surface. This is version 1 it can able to draw all vector drawing (because stepper used here is very cheap) in any scale.
+
+[video](https://www.instructables.com/id/Trash-Built-BT-Line-Drawing-Bot-Detailed-Maths-My-/)
+
+•	Drawing Machine.
+This is a drawing bot with static paper and motile pen stand. This bot is able to draw any type of sketch and also able to do any signatures. It uses stepper motor, servo motor, Arduino board and many more. It is made with the concept of X and Y axis.
+
+[video](https://www.youtube.com/watch?v=atkGcfnsK3A)
+
+•	Arduino XY plotter drawing machine.
+With Drawing Robot you can draw images on wall, panel or A4 paper. You can print pictures or print text. All required hardware for this project are listed below. We will learn how to install and use the Polargraph program for robot control.
+
+[video](https://www.youtube.com/watch?v=T0jwdrgVBBc)
+
+## 6.	Observations:
+###  Local market places :
+1.Eleckzone : Near KLE Technological University, Vidyanagar, Hubli
+
+2.Tweaklabs : Over exploration lab, KLE Technological University campus, Hubli
+
+3.Sunil electronics : Durgadbail
+
+### Online market places:
+
+1.Amazon India
+
+2.Flipkart
+
+3.Bango od
+
+4.Robokart
+
+## 7.	Budget:
 
 
 
