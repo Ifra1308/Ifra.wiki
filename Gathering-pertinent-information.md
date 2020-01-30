@@ -19,15 +19,23 @@ We have gone through many sites like youtube, instructables.com etc, read articl
 A problem or an issue that is prevalent in the present world is ought to have some existing solutions. Though these solutions might not be ideal as they could have some shortcomings, we decided to list them out so that we can take them as a reference to better our project. 
 There are many solutions with respect to the given need statement. There are prototypes that display intricate designs and shapes
 ### 3.	DIY Projects:
-Snaily Bot infinite surface drawing bot.
+        Snaily Bot infinite surface drawing bot.
 
 ![](https://github.com/Ifra1308/Ifra/blob/master/1.jpg)
 
-•	Sphere-O-Bot.
+	Sphere-O-Bot.
 
 ![](https://github.com/Ifra1308/Ifra/blob/master/DSC_1011-1.jpg)
 
-•	Trash built BT line drawing bot.
+	Trash built BT line drawing bot.
+
+![](https://github.com/Ifra1308/Ifra/blob/master/uploads2ftmp2f976da3e3-f35e-480d-a95b-7a15ac810e552ffr812hyjy578o4b_large_qkJZixD3jR.jpg)
+
+	Drawing Machine.
+
+	Arduino XY plotter drawing machine.
+
+
 
 
 
