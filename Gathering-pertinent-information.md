@@ -20,5 +20,6 @@ A problem or an issue that is prevalent in the present world is ought to have so
 There are many solutions with respect to the given need statement. There are prototypes that display intricate designs and shapes
 ### 3.	DIY Projects:
 Snaily Bot infinite surface drawing bot.
+![](https://github.com/Ifra1308/Ifra/blob/master/1.jpg)
 
 
